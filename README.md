@@ -1,0 +1,38 @@
+# DeployDesk for Mac
+
+Manage Linux servers over SSH, ship versioned builds, and investigate database performance from one macOS workspace.
+
+[Explore the website](https://geo-rahul.github.io/deploydesk/) · [Download the Mac preview](https://github.com/geo-rahul/deploydesk/releases/tag/v0.43.1) · [All releases](https://github.com/geo-rahul/deploydesk/releases)
+
+![DeployDesk server overview with sample data](images/overview.png)
+
+## Install the preview
+
+**0.43.1 (62) · Apple silicon · macOS 13 Ventura or newer.** This test build has an ad hoc signature. It lacks Apple Developer ID signing and notarization, so macOS may block it. Use a test machine and non-production accounts. Follow [Apple’s app security guidance](https://support.apple.com/en-us/102445) and keep system security protections enabled. If your Mac requires a notarized app, wait for a signed release.
+
+1. Download [DeployDesk-0.43.1-arm64.dmg](https://github.com/geo-rahul/deploydesk/releases/download/v0.43.1/DeployDesk-0.43.1-arm64.dmg) from this repository. Ignore the automatically generated source archives, which contain the website.
+2. Run `shasum -a 256 ~/Downloads/DeployDesk-0.43.1-arm64.dmg` in Terminal and compare the result with [SHA256SUMS](https://github.com/geo-rahul/deploydesk/releases/download/v0.43.1/SHA256SUMS). Stop if they differ. Checksums help detect corrupt downloads and do not verify the publisher.
+3. Open the disk image, drag DeployDesk to Applications and eject the disk. Launch from Applications.
+4. Start with **This Mac → Deployments → Deploy sample** to preview a static site locally. To add a Linux test server, click **+** in the toolbar and check its SSH fingerprint against a trusted source before connecting.
+
+## What you can do
+
+- **Observe** CPU, memory, disk, network activity and processes. Use Command Center to compare hosts, configure alerts, monitor HTTP endpoints and read systemd service logs.
+- **Connect** with your SSH agent, key or password. Split terminals, save workspaces, reuse commands, attach tmux sessions and set up local, remote and SOCKS5 tunnels.
+- **Manage files** in two SFTP panes, queue transfers and review permissions.
+- **Ship builds** with local previews, release verification, Git branch deployments, health checks and rollback. Optional hosting and TLS configuration need explicit server setup and appropriate privileges. Rolling back files does not reverse a database migration.
+- **Investigate databases** with object explorers, saved SQL, relationship diagrams, performance history, locks, plan comparisons, release impact and reviewed changes. Tools vary by engine and permissions.
+
+## Optional Database Studio setup
+
+For features that request Studio drivers, install Python 3.11+ with venv and pip. Download [install_studio_drivers.sh](https://github.com/geo-rahul/deploydesk/releases/download/v0.43.1/install_studio_drivers.sh), verify its SHA-256 against the release checksums and review the script before running it. In Terminal, run `bash ~/Downloads/install_studio_drivers.sh` as your regular user. The script downloads third-party packages with pip into `~/Library/Application Support/DeployDesk/StudioDrivers-v1`. Reopen the connection after setup. Backup and recovery tools may also require the database vendor’s utilities.
+
+PostgreSQL, MySQL, MariaDB and SQLite offer SQL workspaces. SQL Server, Oracle, Redis, MongoDB, ClickHouse and Elasticsearch have focused browsers and engine-specific operations. Choose **Connection capabilities** to see available actions.
+
+## Updates and privacy
+
+Updates are manual in this preview. Check [Releases](https://github.com/geo-rahul/deploydesk/releases), save your work, finish active operations, back up your local data, quit DeployDesk and replace only the application in Applications. Keep your Application Support folder and Keychain entries. Test upgrades with non-production data.
+
+DeployDesk and this site have no usage analytics. GitHub hosts the pages and publishes aggregate asset download counts. DeployDesk connects to the hosts and endpoints you configure. This repository contains the website and public downloads. Application development happens separately.
+
+[Report an issue](https://github.com/geo-rahul/deploydesk/issues) with the macOS version, build number and steps to reproduce. Issues are public. Remove credentials, server addresses, database contents and other sensitive details.
