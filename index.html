@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeployDesk for Mac — Manage Linux servers over SSH</title>
+  <meta name="description" content="Explore DeployDesk for macOS. Monitor Linux servers, open SSH terminals, ship releases and inspect databases from one Mac app.">
+  <meta name="theme-color" content="#101536">
+  <meta property="og:title" content="DeployDesk for Mac">
+  <meta property="og:description" content="Take a tour of the macOS workspace for Linux servers, deployments and databases.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://geo-rahul.github.io/deploydesk/">
+  <meta property="og:image" content="https://geo-rahul.github.io/deploydesk/images/terminal.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="canonical" href="https://geo-rahul.github.io/deploydesk/">
+  <link rel="icon" href="images/icon.png">
+  <link rel="preload" href="images/alpine.png" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="tour.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="mac" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="13" rx="2"/><path d="M1 20h22"/></symbol>
+    <symbol id="pulse" viewBox="0 0 24 24"><path d="M1 12h5l4-9 4 18 4-9h5"/></symbol>
+    <symbol id="shell" viewBox="0 0 24 24"><path d="m3 5 7 7-7 7m10 0h8"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5M3 12a9 3 0 0 0 18 0"/></symbol>
+    <symbol id="files" viewBox="0 0 24 24"><path d="M2 6q0-2 2-2h6l3 3h7q2 0 2 2v9q0 2-2 2H4q-2 0-2-2zM2 10h20"/></symbol>
+    <symbol id="logs" viewBox="0 0 24 24"><path d="M3 6h18M3 12h12M3 18h7m9-3 3 3-3 3"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+  </svg>
+  <a class="skip" href="#features">Skip to features</a>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="#top"><img src="images/icon.png" alt="" width="44" height="44">DeployDesk</a>
+      <div class="links"><a href="#features">Features</a><a href="#studio">Databases</a><a href="#faq">FAQ</a><a href="https://github.com/geo-rahul/deploydesk">GitHub ↗</a></div>
+      <a class="status" href="#release"><i></i>0.43.1 Preview</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="landscape"></div>
+      <div class="intro">
+        <h1 id="title">Your servers. <span>One Mac app.</span></h1>
+        <p>Monitor Linux servers, open SSH terminals, deploy apps,<br class="wide"> and explore databases from your Mac.</p>
+        <div class="actions">
+          <a class="button primary" href="#release"><svg aria-hidden="true"><use href="#download"/></svg>Download for Mac</a>
+          <a class="button glass" href="images/overview.png" data-tour="0">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path fill="currentColor" stroke="none" d="M10 7.7v8.6l6.5-4.3z"/></svg>Take the tour
+          </a>
+        </div>
+        <small>Apple silicon &nbsp;·&nbsp; macOS 13+ &nbsp;·&nbsp; Free preview</small>
+      </div>
+      <a href="images/overview.png" class="screen" data-tour="0" data-name="Server overview" aria-label="Open the server overview in the product tour">
+        <img src="images/overview.png" alt="CPU, memory, network traffic and running processes on a staging server" width="1116" height="870" fetchpriority="high">
+      </a>
+    </section>
+    <section id="features" class="wrap section">
+      <p class="label">Inside DeployDesk</p>
+      <h2>From a server alert<br> to a working fix.</h2>
+      <div class="grid">
+        <a href="images/fleet.png" data-tour="1" data-name="Command Center">
+          <svg aria-hidden="true"><use href="#pulse"/></svg>
+          <h3>Watch your fleet</h3>
+          <p>Compare CPU, memory, disk and network activity across hosts. Set thresholds, check HTTP endpoints and keep alerts in view from the menu bar.</p>
+          <span>Command Center <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+          <div class="shot"><img fetchpriority="low" src="images/fleet.png" alt="Command Center with four servers, resource bars and a memory warning"></div>
+        </a>
+        <a href="images/terminal.png" data-tour="2" data-name="SSH terminal">
+          <svg aria-hidden="true"><use href="#shell"/></svg>
+          <h3>Keep your shells together</h3>
+          <p>Split panes, save layouts and reconnect to tmux sessions. Organize commands by category and review the target server before sending.</p>
+          <span>SSH terminal <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+          <div class="shot"><img fetchpriority="low" src="images/terminal.png" alt="Two SSH sessions beside the categorized command library"></div>
+        </a>
+        <a href="images/logs.png" data-tour="3" data-name="Services & logs">
+          <svg aria-hidden="true"><use href="#logs"/></svg>
+          <h3>Find the failing service</h3>
+          <p>Filter systemd units by state. Search live journal entries, pause the stream and restart a service while you investigate.</p>
+          <span>Services & logs <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+          <div class="shot"><img fetchpriority="low" src="images/logs.png" alt="Service list and live Nginx log with a connection timeout"></div>
+        </a>
+        <a href="images/files.png" data-tour="4" data-name="SFTP files">
+          <svg aria-hidden="true"><use href="#files"/></svg>
+          <h3>Work on both sides</h3>
+          <p>Browse your Mac and a server side by side. Queue uploads and downloads, check permissions and edit small configuration files with conflict detection.</p>
+          <span>SFTP files <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+          <div class="shot"><img fetchpriority="low" src="images/files.png" alt="Local build folder and remote projects in the SFTP browser"></div>
+        </a>
+        <a href="images/releases.png" data-tour="5" data-name="Releases">
+          <svg aria-hidden="true"><use href="#layers"/></svg>
+          <h3>Ship a version you can revisit</h3>
+          <p>Preview a static site locally, upload a build or watch a Git branch. Check the new release and roll back to a verified file snapshot if needed.</p>
+          <span>Releases <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+          <div class="shot"><img fetchpriority="low" src="images/releases.png" alt="Hosting, HTTPS, branch automation and release history for a sample portal"></div>
+        </a>
+        <a href="images/databases.png" data-tour="6" data-name="Database health">
+          <svg aria-hidden="true"><use href="#database"/></svg>
+          <h3>See what changed after deploy</h3>
+          <p>Compare query latency before and after a release. Trace blocked sessions, inspect wait events and compare execution plans on supported databases.</p>
+          <span>Database health <svg aria-hidden="true"><use href="#arrow"/></svg></span>
+          <div class="shot"><img fetchpriority="low" src="images/databases.png" alt="PostgreSQL dashboard showing connection usage, cache hits and response time"></div>
+        </a>
+      </div>
+    </section>
+    <section id="studio" class="wrap section">
+      <p class="label">Database Studio</p>
+      <h2>Ten engines. One workspace.</h2>
+      <div class="studio">
+        <div>
+          <h3>Explore your schema</h3>
+          <p>Open PostgreSQL, MySQL, MariaDB or SQLite. Browse tables, follow relationships, save SQL and export results. Start in read-only mode and review supported edits before committing.</p>
+          <h3>Go beyond SQL</h3>
+          <p>Inspect Redis keys, filter MongoDB documents and search Elasticsearch. Open dedicated views for SQL Server, Oracle and ClickHouse.</p>
+        </div>
+        <a href="images/diagram.png" data-tour="7" data-name="Schema diagram"><img fetchpriority="low" width="880" height="600" src="images/diagram.png" alt="Orders linked to customers in a SQLite relationship diagram using the light theme"><span>Explore the diagram ↗</span></a>
+      </div>
+    </section>
+    <section class="wrap more" aria-labelledby="tools">
+      <h3 id="tools">More tools in DeployDesk</h3>
+      <details><summary>Database administration, automation and recovery</summary>
+        <p>Compare database activity and capacity, investigate slow queries, inspect index health and export incident reports. Review roles, grants and schema changes. Schedule backups, sync tables, mask copies and rehearse PostgreSQL point-in-time recovery in isolation. Support varies by engine, permissions and installed tools. Some workflows require <a href="https://github.com/geo-rahul/deploydesk#optional-database-studio-setup">optional Studio drivers</a>.</p>
+      </details>
+      <details><summary>SSH keys, tunnels and port forwarding</summary>
+        <p>Group hosts by environment, verify fingerprints and connect with an SSH agent, password or key file. Generate encrypted keys and optionally save credentials in macOS Keychain. Forward a port locally or remotely, or run a SOCKS5 proxy over SSH.</p>
+      </details>
+      <details><summary>Deployment automation, domains and HTTPS</summary>
+        <p>Prepare static sites, Node.js, Python and Odoo releases on compatible Linux hosts. Configure health checks, systemd services and branch deployments. Domain routing and TLS through Nginx or Apache require an optional hosting helper and administrator approval. A file rollback leaves database changes in place.</p>
+      </details>
+      <details><summary>Local tools, themes and shortcuts</summary>
+        <p>Inspect Mac resource use, try builds on a local preview URL and revisit snapshots and recent activity. Press ⌘K for Quick find. Choose Classic, Glacier, Sage or Cashmere with light or dark mode and three interface densities.</p>
+      </details>
+    </section>
+    <section class="wrap section" id="release" aria-labelledby="get">
+      <div class="release-panel">
+        <img src="images/icon.png" alt="" width="140" height="140" loading="lazy">
+        <div>
+          <p class="label">Public preview · 0.43.1 (62)</p>
+          <h2 id="get">Get DeployDesk for Mac</h2>
+          <p class="system"><svg aria-hidden="true"><use href="#mac"/></svg>Apple silicon · macOS 13 or later · 18.1 MB</p>
+          <p>This test build is ad hoc signed and hasn’t been notarized by Apple. macOS may block it. Use a test Mac and non-production accounts. Updates are manual.</p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/geo-rahul/deploydesk/releases/download/v0.43.1/DeployDesk-0.43.1-arm64.dmg"><svg aria-hidden="true"><use href="#download"/></svg>Download .dmg</a>
+            <a class="notes" href="https://github.com/geo-rahul/deploydesk/releases/tag/v0.43.1">Release notes ↗</a>
+          </div>
+        </div>
+      </div>
+      <details><summary>Verify the download and install</summary>
+        <p>Run <code>shasum -a 256 ~/Downloads/DeployDesk-0.43.1-arm64.dmg</code> in Terminal. Check the result against <a href="https://github.com/geo-rahul/deploydesk/releases/download/v0.43.1/SHA256SUMS">the release checksums</a>. If it differs, stop. A matching checksum verifies file integrity only.</p>
+        <p>Open the disk image, drag DeployDesk into Applications and eject the image. Launch from Applications. If macOS blocks it, see <a href="https://support.apple.com/en-us/102445">Apple’s security guidance</a>. Keep system protections enabled.</p>
+      </details>
+    </section>
+    <section class="wrap section" id="faq">
+      <div><p class="label">FAQ</p><h2>Good to know.</h2></div>
+      <div>
+        <details><summary>Can I try it without a server?</summary><p>Yes. Open This Mac, choose Deployments, then Deploy sample. You can preview a static site in your browser and explore the local dashboard without a DeployDesk account.</p></details>
+        <details><summary>Do I need a Linux agent?</summary><p>Basic SSH access needs no DeployDesk agent. Check the server fingerprint before connecting. Tools such as tmux, SFTP and systemd depend on what the remote host provides. Some hosting and automation features need additional setup.</p></details>
+        <details><summary>Where does my data go?</summary><p>Workspace files live on your Mac in Application Support. Some history and configuration files are plain text, so keep secrets out of saved commands. Credential storage in Keychain is optional. DeployDesk contacts the systems you configure.</p><p>There are no usage analytics in the app or on this site. GitHub hosts the site and files and provides aggregate download counts. Repeat downloads count separately. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p></details>
+        <details><summary>How do I get updates?</summary><p>Check <a href="https://github.com/geo-rahul/deploydesk/releases">GitHub Releases</a> for new builds. Automatic checks are disabled in this preview. Finish active tasks, back up your workspace, quit DeployDesk and replace only the app. Keep your Application Support folder and Keychain items.</p></details>
+        <details><summary>How can I share feedback?</summary><p>Open a <a href="https://github.com/geo-rahul/deploydesk/issues">GitHub issue</a> with your macOS version, build number and steps to reproduce. Issues are public. Remove credentials, hostnames, logs and customer data before posting.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#top"><img src="images/icon.png" alt="" width="36" height="36">DeployDesk</a>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+  <dialog aria-label="DeployDesk product tour">
+    <div class="toolbar">
+      <strong aria-live="polite"></strong>
+      <button type="button" aria-label="Close tour" class="close" autofocus><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+    </div>
+    <a class="full" target="_blank" rel="noopener"><img alt=""></a>
+    <div class="controls">
+      <button type="button" aria-label="Previous screenshot" class="previous"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <a class="original" target="_blank" rel="noopener">Open full size ↗</a>
+      <button type="button" aria-label="Next screenshot" class="next"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
