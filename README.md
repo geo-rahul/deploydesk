@@ -8,10 +8,10 @@ Manage Linux servers over SSH, ship versioned builds, and investigate database p
 
 ## Install the preview
 
-**0.44.1 (64) · Apple silicon · macOS 13 Ventura or newer.** This test build has an ad hoc signature. It lacks Apple Developer ID signing and notarization, so macOS may block it. Use a test machine and non-production accounts. Follow [Apple’s app security guidance](https://support.apple.com/en-us/102445) and keep system security protections enabled. If your Mac requires a notarized app, wait for a signed release.
+**0.44.1 (65) · Apple silicon · macOS 13 Ventura or newer.** This test build has an ad hoc signature. It lacks Apple Developer ID signing and notarization, so macOS may block it. Use a test machine and non-production accounts. Follow [Apple’s app security guidance](https://support.apple.com/en-us/102445) and keep system security protections enabled. If your Mac requires a notarized app, wait for a signed release.
 
-1. Download [DeployDesk-0.44.1-arm64.dmg](https://github.com/geo-rahul/deploydesk/releases/download/v0.44.1/DeployDesk-0.44.1-arm64.dmg) from this repository. Ignore the automatically generated source archives, which contain the website.
-2. Run `shasum -a 256 ~/Downloads/DeployDesk-0.44.1-arm64.dmg` in Terminal and compare the result with [SHA256SUMS](https://github.com/geo-rahul/deploydesk/releases/download/v0.44.1/SHA256SUMS). Stop if they differ. Checksums help detect corrupt downloads and do not verify the publisher.
+1. Download [DeployDesk-0.44.1-build65-arm64.dmg](https://github.com/geo-rahul/deploydesk/releases/download/v0.44.1/DeployDesk-0.44.1-build65-arm64.dmg) from this repository. Ignore the automatically generated source archives, which contain the website.
+2. Run `shasum -a 256 ~/Downloads/DeployDesk-0.44.1-build65-arm64.dmg` in Terminal and compare the result with [SHA256SUMS-build65](https://github.com/geo-rahul/deploydesk/releases/download/v0.44.1/SHA256SUMS-build65). Stop if they differ. Checksums help detect corrupt downloads and do not verify the publisher.
 3. Open the disk image, drag DeployDesk to Applications and eject the disk. Launch from Applications.
 4. Start with **This Mac → Deployments → Deploy sample** to preview a static site locally. To add a Linux test server, click **+** in the toolbar and check its SSH fingerprint against a trusted source before connecting.
 
@@ -31,11 +31,11 @@ PostgreSQL, MySQL, MariaDB and SQLite offer SQL workspaces. SQL Server, Oracle, 
 
 ## Updates and privacy
 
-**Already using 0.44.0?** Open Settings → Software Updates → Check now to review 0.44.1. This preview changes only the version and build number.
+**Use build 65.** This fixes a startup issue that could prevent GitHub checks and in-app alerts. The original build 64 disk image remains on GitHub for reference. Choose the DMG marked **build65**.
 
-**Upgrading from 0.43.1 or earlier?** Download 0.44.1 manually once. Save your work, finish active operations, back up your data, quit DeployDesk and replace only the app in Applications. Keep your Application Support folder and Keychain entries. Test upgrades with non-production data.
+**Upgrading from 0.44.0, earlier versions or 0.44.1 build 64?** Download build 65 manually once. Save your work, finish active operations, back up your data, quit DeployDesk and replace only the app in Applications. Keep your Application Support folder and Keychain entries. Test upgrades with non-production data.
 
-Starting in 0.44.0, DeployDesk checks GitHub for new releases and previews at launch and every six hours while open. Open **Settings → Software Updates** to disable automatic checks, check now or opt into macOS notifications. New releases appear in the app with release notes, a 24-hour reminder and a skip option. Manual checks can show skipped versions.
+Starting in 0.44.1 build 65, DeployDesk checks GitHub for new releases and previews at launch and every six hours while open. Open **Settings → Software Updates** to disable automatic checks, check now or opt into macOS notifications. New releases appear in the app with release notes, a 24-hour reminder and a skip option. Manual checks can show skipped versions.
 
 Choosing **Download .dmg** in DeployDesk checks for active work and backs up local settings before opening the download in your browser. This backup excludes private keys, database files and snapshots. Keep your own full backup. Verify the DMG, quit and replace only the app. Installation is manual.
 
