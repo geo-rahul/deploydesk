@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install DeployDesk on Mac · “DeployDesk” Not Opened help</title>
+  <meta name="description" content="Check your DeployDesk download, install the Mac preview and understand the “DeployDesk” Not Opened warning with illustrated steps.">
+  <meta name="theme-color" content="#101536">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="canonical" href="https://geo-rahul.github.io/deploydesk/install.html">
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="install.css">
+  <script defer src="verify.js"></script>
+</head>
+<body id="top">
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="./"><img src="images/icon.png" width="44" height="44" alt="">DeployDesk</a>
+      <a class="status" href="./">← Back to site</a>
+    </nav>
+  </header>
+  <main>
+    <div class="guide-hero">
+      <div class="wrap">
+        <p class="label">Mac installation guide</p>
+        <h1>Install DeployDesk</h1>
+        <p>Free preview 0.44.2 · Build 66 · Apple silicon · macOS 13+</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/geo-rahul/deploydesk/releases/download/v0.44.2/DeployDesk-0.44.2-arm64.dmg">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+            Download .dmg <span>18.2 MB</span>
+          </a>
+          <a class="button glass" href="#warning">“DeployDesk” Not Opened? ↓</a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap steps">
+      <aside class="before">
+        <p><strong>Before you start</strong> &nbsp; This preview is ad hoc signed and hasn’t been notarized by Apple. macOS may block it. Use a test Mac and non-production accounts.</p>
+        <details id="update">
+          <summary>Updating an existing installation?</summary>
+          <p>In 0.44.1 build 65, choose <strong>Settings → Software Updates → Check now</strong>. On earlier builds, use the download above. The in-app download backs up local settings only. Save your work, finish active tasks, make a full backup and quit DeployDesk before replacing it.</p>
+          <p>In step 2 choose <strong>Replace</strong> for DeployDesk.app only. Keep your Application Support folder, SSH keys, databases and Keychain items. If your Mac requires notarized software, keep your working version and wait for a notarized release.</p>
+        </details>
+      </aside>
+      <section id="verify" aria-labelledby="verify-title">
+        <div>
+          <p class="label">Step 01</p>
+          <h2 id="verify-title">Check your download</h2>
+          <p>Download the disk image from the <a href="https://github.com/geo-rahul/deploydesk/releases/tag/v0.44.2">official GitHub release</a>. Choose the <strong>.dmg</strong> file from Downloads to compare it with the published SHA-256 checksum.</p>
+          <p>Stop if it differs. A match confirms the file’s contents. It can’t establish that the publisher is trustworthy or the app is safe.</p>
+          <details id="terminal">
+            <summary>Check in Terminal instead</summary>
+            <p>With the original filename in Downloads, run this command and compare the first 64 characters with <a href="https://github.com/geo-rahul/deploydesk/releases/download/v0.44.2/SHA256SUMS">SHA256SUMS</a>.</p>
+            <code>shasum -a 256 ~/Downloads/DeployDesk-0.44.2-arm64.dmg</code>
+          </details>
+        </div>
+        <div class="scene check">
+          <div class="checker">
+            <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M9 31V8a3 3 0 0 1 3-3h17l10 10v10M28 5v11h11M10 25h15M10 19h9M10 31h10"/><path d="M24 29l10-4 10 4v5q0 7-10 11-10-4-10-11zM30 35l3 3 5-6"/></svg>
+            <strong id="filename">DeployDesk-0.44.2-arm64.dmg</strong>
+            <div id="picker" hidden>
+              <label class="choose">Choose DMG to check
+                <input type="file" accept=".dmg" id="file" aria-describedby="local">
+              </label>
+              <p id="local">Checked on this device. No upload.</p>
+            </div>
+            <p id="result" role="status" aria-live="polite">Use the Terminal instructions to verify your file.</p>
+            <details>
+              <summary>Expected SHA-256</summary>
+              <code id="digest" data-bytes="18174794">3802d2fa40fd1fa5be6fd966fb53aa9ed21bd5f8af174c34f027b68fed64928c</code>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="install" aria-labelledby="install-title">
+        <div>
+          <p class="label">Step 02</p>
+          <h2 id="install-title">Drag to Applications</h2>
+          <p>Double-click the verified DMG. In the window that opens, drag the <strong>DeployDesk</strong> icon onto the blue <strong>Applications</strong> folder. Wait for the copy to finish.</p>
+          <p>In Finder, eject the DeployDesk disk image. Open <strong>Finder → Applications</strong> and double-click DeployDesk there.</p>
+          <p>Already installed the app? Open it from Applications. If it launches, <a href="#ready">you’re done</a>.</p>
+        </div>
+        <div class="scene" role="img" aria-label="Illustration of the disk image. Drag the DeployDesk icon on the right to the Applications folder on the left.">
+          <div class="mac-window" aria-hidden="true">
+            <div class="mac-bar"><i></i>DeployDesk</div>
+            <div class="drag">
+              <div>
+                <svg class="folder" viewBox="0 0 84 72">
+                  <path fill="#3ba9ee" d="M2 62V11Q2 5 9 5H29L37 12H75Q82 12 82 18V62Z"/>
+                  <rect x="6" y="16" width="72" height="38" rx="4" fill="#f4faff"/>
+                  <path fill="#6acbff" d="M2 26Q2 20 8 20H76Q82 20 82 26V61Q82 67 76 67H8Q2 67 2 61Z"/>
+                  <path d="M29 54L44 29M40 29L55 54M28 47H56" stroke="#2688c8" stroke-width="5"/>
+                </svg>
+                Applications
+              </div>
+              <svg class="drag-arrow" viewBox="0 0 80 50"><path d="M74 35Q40 0 6 35M8 16L6 35L25 37"/></svg>
+              <div><img src="images/icon.png" alt="" width="75" height="75">DeployDesk</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="warning" aria-labelledby="warning-title">
+        <div>
+          <p class="label">Step 03 · Only if blocked</p>
+          <h2 id="warning-title">“DeployDesk” Not Opened?</h2>
+          <p>If Apple says it couldn’t verify DeployDesk, click <strong>Done</strong> in the Mac alert. This preview lacks Apple notarization.</p>
+          <p>If you opened the app inside the disk image, <a href="#install">copy it to Applications</a> and try that copy first.</p>
+          <p><strong>Only continue if you trust the source and <a href="#verify">verified the DMG</a>.</strong> If macOS reports malware, damage or that the app will harm your Mac, stop. Do not approve it.</p>
+        </div>
+        <div class="scene alert-scene" role="img" aria-label="Example verification alert with a Done button. This is an illustration, not a system prompt.">
+          <div class="mac-alert" aria-hidden="true">
+            <svg class="caution" viewBox="0 0 52 48"><path d="M22 6Q26-1 30 6L49 39Q52 45 45 45H7Q0 45 3 39Z" fill="#ffcb43"/><path d="M26 16V29M26 36V37" stroke="#342919" stroke-width="4"/></svg>
+            <b>“DeployDesk” Not Opened</b>
+            <span>Apple could not verify “DeployDesk” is free of malware that may harm your Mac or compromise your privacy.</span>
+            <span class="mac-action">Done</span>
+          </div>
+        </div>
+      </section>
+      <section id="security" aria-labelledby="security-title">
+        <div>
+          <p class="label">Step 04 · Trusted copies only</p>
+          <h2 id="security-title">Find Open Anyway</h2>
+          <ol>
+            <li>Open <strong>System Settings → Privacy &amp; Security</strong>. Scroll down to <strong>Security</strong>.</li>
+            <li>Find the message naming <strong>DeployDesk</strong>. Choose <strong>Open Anyway</strong>. On some versions, click <strong>Open</strong> first.</li>
+            <li>Confirm in the macOS prompt and authenticate on your Mac if asked. Open DeployDesk from Applications.</li>
+          </ol>
+          <p>This saves an exception for this app. Keep Gatekeeper enabled. <a href="https://support.apple.com/en-us/102445">Read Apple’s guidance ↗</a></p>
+          <p><a href="#help">Can’t find Open Anyway?</a></p>
+        </div>
+        <div class="scene settings" role="img" aria-label="Illustration of Privacy and Security. The Open Anyway control is beside the blocked DeployDesk message under Security.">
+          <div class="mac-window" aria-hidden="true">
+            <div class="mac-bar"><i></i>Privacy &amp; Security</div>
+            <div class="security-pane">
+              <b>Security</b>
+              <div class="blocked">“DeployDesk” was blocked to protect your Mac.<span class="mac-action">Open Anyway</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div id="ready">
+        <img src="images/icon.png" width="76" height="76" alt="">
+        <div><h2>DeployDesk is open</h2><p>Try <strong>This Mac → Deployments → Deploy sample</strong> to preview a site without connecting a server.</p></div>
+      </div>
+      <section class="questions" aria-labelledby="help">
+        <h2 id="help">Still stuck?</h2>
+        <details>
+          <summary>I can’t find Open Anyway</summary>
+          <p>Try opening DeployDesk from Applications again and check Privacy &amp; Security right away. <a href="https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac">Apple says the option lasts about an hour</a>. On a managed Mac, your administrator may restrict it. Ask your administrator or wait for a notarized release.</p>
+        </details>
+        <details>
+          <summary>The checksum doesn’t match</summary>
+          <p>Leave the file closed. Confirm you’re checking version 0.44.2 for Apple silicon. Download a fresh copy from the <a href="https://github.com/geo-rahul/deploydesk/releases/tag/v0.44.2">official release</a>. If the mismatch persists, <a href="https://github.com/geo-rahul/deploydesk/issues">report it</a> without including personal data.</p>
+        </details>
+        <details>
+          <summary>Is my Mac compatible?</summary>
+          <p>Choose the Apple menu → About This Mac. Look for an Apple M-series chip and macOS 13 Ventura or later. This preview doesn’t support Intel Macs.</p>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap"><a class="brand" href="./"><img src="images/icon.png" alt="" width="36" height="36">DeployDesk</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

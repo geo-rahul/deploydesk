@@ -2,11 +2,13 @@
 
 Manage Linux servers over SSH, ship versioned builds, and investigate database performance from one macOS workspace.
 
-[Explore the website](https://geo-rahul.github.io/deploydesk/) · [Download the Mac preview](https://github.com/geo-rahul/deploydesk/releases/tag/v0.44.2) · [All releases](https://github.com/geo-rahul/deploydesk/releases)
+[Explore the website](https://geo-rahul.github.io/deploydesk/) · [Visual install guide](https://geo-rahul.github.io/deploydesk/install.html) · [Download the Mac preview](https://github.com/geo-rahul/deploydesk/releases/tag/v0.44.2) · [All releases](https://github.com/geo-rahul/deploydesk/releases)
 
 ![DeployDesk server overview with sample data](images/overview.png)
 
 ## Install the preview
+
+**Seeing “DeployDesk” Not Opened?** [View the illustrated macOS warning guide](https://geo-rahul.github.io/deploydesk/install.html#warning). You can [check your DMG locally in the browser](https://geo-rahul.github.io/deploydesk/install.html#verify) without uploading it.
 
 **0.44.2 (66) · Apple silicon · macOS 13 Ventura or newer.** This test build has an ad hoc signature. It lacks Apple Developer ID signing and notarization, so macOS may block it. Use a test machine and non-production accounts. Follow [Apple’s app security guidance](https://support.apple.com/en-us/102445) and keep system security protections enabled. If your Mac requires a notarized app, wait for a signed release.
 

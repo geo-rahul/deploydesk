@@ -36,7 +36,7 @@
   <header>
     <nav class="wrap" aria-label="Main">
       <a class="brand" href="#top"><img src="images/icon.png" alt="" width="44" height="44">DeployDesk</a>
-      <div class="links"><a href="#features">Features</a><a href="#studio">Databases</a><a href="#faq">FAQ</a><a href="https://github.com/geo-rahul/deploydesk">GitHub ↗</a></div>
+      <div class="links"><a href="#features">Features</a><a href="#studio">Databases</a><a href="install.html">Install guide</a><a href="#faq">FAQ</a><a href="https://github.com/geo-rahul/deploydesk">GitHub ↗</a></div>
       <a class="status" href="#release"><i></i>0.44.2 Preview</a>
     </nav>
   </header>
@@ -53,6 +53,7 @@
           </a>
         </div>
         <small>Apple silicon &nbsp;·&nbsp; macOS 13+ &nbsp;·&nbsp; Free preview</small>
+        <a class="guide-link" href="install.html">How to install on macOS →</a>
       </div>
       <a href="images/overview.png" class="screen" data-tour="0" data-name="Server overview" aria-label="Open the server overview in the product tour">
         <img src="images/overview.png" alt="CPU, memory, network traffic and running processes on a staging server" width="1116" height="870" fetchpriority="high">
@@ -141,21 +142,23 @@
           <p class="label">Public preview · 0.44.2 (66)</p>
           <h2 id="get">Get DeployDesk for Mac</h2>
           <p class="system"><svg aria-hidden="true"><use href="#mac"/></svg>Apple silicon · macOS 13 or later · 18.2 MB</p>
-          <p>This test build is ad hoc signed and hasn’t been notarized by Apple. macOS may block it. Use a test Mac and non-production accounts. On 0.44.1 build 65, look for the update in Settings. On earlier builds, download it here.</p>
+          <p>This preview has an ad hoc signature and no Apple notarization. macOS may block it. Use a test Mac and non-production accounts.</p>
           <div class="actions">
             <a class="button primary" href="https://github.com/geo-rahul/deploydesk/releases/download/v0.44.2/DeployDesk-0.44.2-arm64.dmg"><svg aria-hidden="true"><use href="#download"/></svg>Download .dmg</a>
-            <a class="notes" href="https://github.com/geo-rahul/deploydesk/releases/tag/v0.44.2">Release notes ↗</a>
+            <a class="button glass" href="install.html">View install guide <svg aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
+          <p class="install-help"><a href="install.html#warning">Seeing “DeployDesk” Not Opened?</a> <a class="notes" href="https://github.com/geo-rahul/deploydesk/releases/tag/v0.44.2">Release notes ↗</a></p>
         </div>
       </div>
       <details><summary>Verify the download and install</summary>
         <p>Run <code>shasum -a 256 ~/Downloads/DeployDesk-0.44.2-arm64.dmg</code> in Terminal. Check the result against <a href="https://github.com/geo-rahul/deploydesk/releases/download/v0.44.2/SHA256SUMS">the release checksums</a>. If it differs, stop. A matching checksum verifies file integrity only.</p>
-        <p>Open the disk image, drag DeployDesk into Applications and eject the image. Launch from Applications. If macOS blocks it, see <a href="https://support.apple.com/en-us/102445">Apple’s security guidance</a>. Keep system protections enabled.</p>
+        <p>You can also <a href="install.html#verify">check the file in your browser</a>. Follow the <a href="install.html#install">illustrated steps</a> to copy DeployDesk to Applications and open it there.</p>
       </details>
     </section>
     <section class="wrap section" id="faq">
       <div><p class="label">FAQ</p><h2>Good to know.</h2></div>
       <div>
+        <details><summary>Why does my Mac say “DeployDesk” Not Opened?</summary><p>Apple hasn’t notarized this preview. <a href="install.html#warning">See the warning and the steps in Privacy &amp; Security</a>. Only consider an exception if you trust the source and verified your download. Keep Gatekeeper enabled.</p></details>
         <details><summary>Can I try it without a server?</summary><p>Yes. Open This Mac, choose Deployments, then Deploy sample. You can preview a static site in your browser and explore the local dashboard without a DeployDesk account.</p></details>
         <details><summary>Do I need a Linux agent?</summary><p>Basic SSH access needs no DeployDesk agent. Check the server fingerprint before connecting. Tools such as tmux, SFTP and systemd depend on what the remote host provides. Some hosting and automation features need additional setup.</p></details>
         <details><summary>Where does my data go?</summary><p>Workspace files live on your Mac in Application Support. Some history and configuration files are plain text, so keep secrets out of saved commands. Credential storage in Keychain is optional. DeployDesk contacts the systems you configure and checks GitHub for releases unless you turn automatic checks off.</p><p>There are no usage analytics in the app or on this site. GitHub hosts the site and files and provides aggregate download counts. Repeat downloads count separately. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p></details>
