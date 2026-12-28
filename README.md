@@ -2,16 +2,16 @@
 
 Manage Linux servers over SSH, ship versioned builds, and investigate database performance from one macOS workspace.
 
-[Explore the website](https://geo-rahul.github.io/deploydesk/) · [Download the Mac preview](https://github.com/geo-rahul/deploydesk/releases/tag/v0.44.0) · [All releases](https://github.com/geo-rahul/deploydesk/releases)
+[Explore the website](https://geo-rahul.github.io/deploydesk/) · [Download the Mac preview](https://github.com/geo-rahul/deploydesk/releases/tag/v0.44.1) · [All releases](https://github.com/geo-rahul/deploydesk/releases)
 
 ![DeployDesk server overview with sample data](images/overview.png)
 
 ## Install the preview
 
-**0.44.0 (63) · Apple silicon · macOS 13 Ventura or newer.** This test build has an ad hoc signature. It lacks Apple Developer ID signing and notarization, so macOS may block it. Use a test machine and non-production accounts. Follow [Apple’s app security guidance](https://support.apple.com/en-us/102445) and keep system security protections enabled. If your Mac requires a notarized app, wait for a signed release.
+**0.44.1 (64) · Apple silicon · macOS 13 Ventura or newer.** This test build has an ad hoc signature. It lacks Apple Developer ID signing and notarization, so macOS may block it. Use a test machine and non-production accounts. Follow [Apple’s app security guidance](https://support.apple.com/en-us/102445) and keep system security protections enabled. If your Mac requires a notarized app, wait for a signed release.
 
-1. Download [DeployDesk-0.44.0-arm64.dmg](https://github.com/geo-rahul/deploydesk/releases/download/v0.44.0/DeployDesk-0.44.0-arm64.dmg) from this repository. Ignore the automatically generated source archives, which contain the website.
-2. Run `shasum -a 256 ~/Downloads/DeployDesk-0.44.0-arm64.dmg` in Terminal and compare the result with [SHA256SUMS](https://github.com/geo-rahul/deploydesk/releases/download/v0.44.0/SHA256SUMS). Stop if they differ. Checksums help detect corrupt downloads and do not verify the publisher.
+1. Download [DeployDesk-0.44.1-arm64.dmg](https://github.com/geo-rahul/deploydesk/releases/download/v0.44.1/DeployDesk-0.44.1-arm64.dmg) from this repository. Ignore the automatically generated source archives, which contain the website.
+2. Run `shasum -a 256 ~/Downloads/DeployDesk-0.44.1-arm64.dmg` in Terminal and compare the result with [SHA256SUMS](https://github.com/geo-rahul/deploydesk/releases/download/v0.44.1/SHA256SUMS). Stop if they differ. Checksums help detect corrupt downloads and do not verify the publisher.
 3. Open the disk image, drag DeployDesk to Applications and eject the disk. Launch from Applications.
 4. Start with **This Mac → Deployments → Deploy sample** to preview a static site locally. To add a Linux test server, click **+** in the toolbar and check its SSH fingerprint against a trusted source before connecting.
 
@@ -25,13 +25,15 @@ Manage Linux servers over SSH, ship versioned builds, and investigate database p
 
 ## Optional Database Studio setup
 
-For features that request Studio drivers, install Python 3.11+ with venv and pip. Download [install_studio_drivers.sh](https://github.com/geo-rahul/deploydesk/releases/download/v0.44.0/install_studio_drivers.sh), verify its SHA-256 against the release checksums and review the script before running it. In Terminal, run `bash ~/Downloads/install_studio_drivers.sh` as your regular user. The script downloads third-party packages with pip into `~/Library/Application Support/DeployDesk/StudioDrivers-v1`. Reopen the connection after setup. Backup and recovery tools may also require the database vendor’s utilities.
+For features that request Studio drivers, install Python 3.11+ with venv and pip. Download [install_studio_drivers.sh](https://github.com/geo-rahul/deploydesk/releases/download/v0.44.1/install_studio_drivers.sh), verify its SHA-256 against the release checksums and review the script before running it. In Terminal, run `bash ~/Downloads/install_studio_drivers.sh` as your regular user. The script downloads third-party packages with pip into `~/Library/Application Support/DeployDesk/StudioDrivers-v1`. Reopen the connection after setup. Backup and recovery tools may also require the database vendor’s utilities.
 
 PostgreSQL, MySQL, MariaDB and SQLite offer SQL workspaces. SQL Server, Oracle, Redis, MongoDB, ClickHouse and Elasticsearch have focused browsers and engine-specific operations. Choose **Connection capabilities** to see available actions.
 
 ## Updates and privacy
 
-**Upgrading from 0.43.1 or earlier?** Download 0.44.0 manually once. Save your work, finish active operations, back up your data, quit DeployDesk and replace only the app in Applications. Keep your Application Support folder and Keychain entries. Test upgrades with non-production data.
+**Already using 0.44.0?** Open Settings → Software Updates → Check now to review 0.44.1. This preview changes only the version and build number.
+
+**Upgrading from 0.43.1 or earlier?** Download 0.44.1 manually once. Save your work, finish active operations, back up your data, quit DeployDesk and replace only the app in Applications. Keep your Application Support folder and Keychain entries. Test upgrades with non-production data.
 
 Starting in 0.44.0, DeployDesk checks GitHub for new releases and previews at launch and every six hours while open. Open **Settings → Software Updates** to disable automatic checks, check now or opt into macOS notifications. New releases appear in the app with release notes, a 24-hour reminder and a skip option. Manual checks can show skipped versions.
 
