@@ -48,9 +48,9 @@
         <article id="android">
           <p class="label">Android 10+</p><h3>Android</h3>
           <!-- android-release -->
-          <p>Public beta · Use test accounts only. Version 0.1.0 (5). Check the APK against the checksum in the release notes. Open the APK and approve installation in Android. If asked, allow installation for the browser or file manager you used. You can turn that permission off again afterwards.</p>
-          <a href="https://github.com/geo-rahul/deploydesk/releases/download/android-beta-v0.1.0-5/app.deploydesk.mobile.beta-0.1.0-5.apk">Download Android beta APK ↓</a>
-          <a href="https://github.com/geo-rahul/deploydesk/releases/tag/android-beta-v0.1.0-5">Release notes ↗</a>
+          <p>Public beta · Use test accounts only. Version 0.1.1 (6). Check the APK against the checksum in the release notes. Open the APK and approve installation in Android. If asked, allow installation for the browser or file manager you used. You can turn that permission off again afterwards.</p>
+          <a href="https://github.com/geo-rahul/deploydesk/releases/download/android-beta-v0.1.1-6/app.deploydesk.mobile.beta-0.1.1-6.apk">Download Android beta APK ↓</a>
+          <a href="https://github.com/geo-rahul/deploydesk/releases/tag/android-beta-v0.1.1-6">Release notes ↗</a>
           <!-- /android-release -->
         </article>
         <article id="iphone">
@@ -61,7 +61,7 @@
           <!-- /ios-release -->
         </article>
       </div>
-      <p class="note"><strong>Testing Nearby Sync?</strong> <a href="./#release">Download DeployDesk 0.45.0 for Mac →</a> for Apple silicon on macOS 13 or later. On 0.44.2, choose Settings → Software Updates → Check now. Back up your data and replace only the app. The earlier Link beta 0.45.0 (67) is the same build. Use test profiles only.</p>
+      <p class="note"><strong>Already paired?</strong> Update both apps in place. Get <a href="./#release">DeployDesk 0.45.1 for Mac →</a> through Settings → Software Updates and Android beta 0.1.1 (6) through More → Software updates. Back up your Mac data and replace only the app. Keep the Android beta installed and retain your pairing.</p>
     </section>
     <section id="pair" class="wrap section">
       <p class="label">Nearby Sync</p>
@@ -69,7 +69,7 @@
       <ol class="steps">
         <li><h3>Open Link on your Mac</h3><p>Join the same trusted Wi-Fi network. In DeployDesk, go to Settings → Linked Devices, enable Link and choose Manage → Link a device. Select the local interface and keep Manage open.</p></li>
         <li><h3>Compare the codes</h3><p>Tap Link Desktop on your phone. Scan the QR code or enter the one-time ticket within two minutes. Compare all six digits on both screens. Reject the request if they differ.</p></li>
-        <li><h3>Approve this phone</h3><p>On the Mac, select Review access. Choose up to 256 items for this phone, then approve. Later, open Allow reconnect on the Mac and tap Sync now on the phone to pull changes.</p></li>
+        <li><h3>Approve this phone</h3><p>On the Mac, select Review access. Choose up to 256 items for this phone, then approve. Close Manage after approval. When Linked Devices shows Ready for phone sync, tap Sync now on the phone.</p></li>
       </ol>
       <div class="route" aria-label="Two separate direct connections">
         <div><strong>Mac</strong><span>DeployDesk Link</span></div>
@@ -102,7 +102,7 @@
       <div>
         <details open><summary>What technology connects the devices?</summary>
           <p>DeployDesk uses Flutter and Dart with native Kotlin and Swift integrations. Bonjour (mDNS/DNS-SD) helps find the Mac on your local network. A private IPv4 address and port connect the phone directly to Link. Manual entry works when discovery is blocked but the network still permits direct connections.</p>
-          <p>The ticket pins the Mac’s TLS certificate. Your phone signs a fresh challenge with a dedicated P-256 Link key. After approval, the phone pulls a snapshot, then versioned changes. The Mac checks access again for each phone. Closing Manage stops the listener.</p>
+          <p>The ticket pins the Mac’s TLS certificate. Your phone signs a fresh challenge with a dedicated P-256 Link key. After approval, the phone pulls a snapshot, then versioned changes. The Mac checks access again for each phone. Closing Manage cancels unused tickets. With Link enabled and a phone approved for sharing, the awake Mac listens on private Wi-Fi at TCP port 47821 while DeployDesk runs. Turn Link off on untrusted networks.</p>
         </details>
         <details><summary>What stays on my Mac?</summary>
           <p>Only approved profile details, verified fingerprints, commands, thresholds and supported database settings transfer. Mac passwords, private keys and terminal history stay out of sync. Review command text for secrets. Changes on the phone never overwrite the Mac workspace.</p>
@@ -116,8 +116,11 @@
           <p>Android GitHub builds can download APKs automatically on unmetered Wi-Fi if you opt in. DeployDesk verifies the file, app identity and signing certificate before Android asks for confirmation. Finish terminal work first. If Android asks, allow installs for DeployDesk only and return to Install update.</p>
           <p>On iPhone, GitHub announces the version. Install through TestFlight or the App Store and manage automatic installation there. Do not try to install a GitHub source archive on a phone.</p>
         </details>
+        <details open><summary>How do I sync again?</summary>
+          <p>Tap Sync now on your phone or enable Sync on unlock under More. You can leave Manage closed. If your Mac’s address changes, Android tries local discovery and checks the saved certificate before syncing. If discovery is blocked, enter the address and port from Linked Devices → Manage in More → Reconnect to Mac.</p>
+        </details>
         <details><summary>What if the Mac is unreachable?</summary>
-          <p>Check Local Network access on your Mac and iPhone, the chosen Wi-Fi interface and any network isolation. Reopen Manage. If the address or port changed, use Reconnect to Mac. Never expose the pairing port to the internet. Existing direct SSH access works independently.</p>
+          <p>Keep DeployDesk open on your awake Mac. Check that Link is enabled and your phone is approved and unpaused. Both devices need the same trusted Wi-Fi with local connections allowed. Check Local Network access, firewall rules and guest Wi-Fi isolation. Never expose the pairing port to the internet. Existing direct SSH access works independently.</p>
         </details>
         <details><summary>What if a phone is lost?</summary>
           <p>Remove it from Linked Devices on the Mac to stop future sync. Ask your administrator to revoke its SSH key on every account, close active sessions and rotate exposed passwords. Removal cannot erase an offline phone. Use device lock or remote erase and pair a replacement separately.</p>
