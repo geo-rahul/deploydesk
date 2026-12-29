@@ -26,11 +26,11 @@
       <div class="wrap">
         <p class="label">Mac installation guide</p>
         <h1>Install DeployDesk</h1>
-        <p>Free preview 0.44.2 · Build 66 · Apple silicon · macOS 13+</p>
+        <p>Free preview 0.45.0 · Build 67 · Apple silicon · macOS 13+</p>
         <div class="actions">
-          <a class="button primary" href="https://github.com/geo-rahul/deploydesk/releases/download/v0.44.2/DeployDesk-0.44.2-arm64.dmg">
+          <a class="button primary" href="https://github.com/geo-rahul/deploydesk/releases/download/v0.45.0/DeployDesk-0.45.0-arm64.dmg">
             <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
-            Download .dmg <span>18.2 MB</span>
+            Download .dmg <span>18.3 MB</span>
           </a>
           <a class="button glass" href="#warning">“DeployDesk” Not Opened? ↓</a>
         </div>
@@ -41,26 +41,26 @@
         <p><strong>Before you start</strong> &nbsp; This preview is ad hoc signed and hasn’t been notarized by Apple. macOS may block it. Use a test Mac and non-production accounts.</p>
         <details id="update">
           <summary>Updating an existing installation?</summary>
-          <p>In 0.44.1 build 65, choose <strong>Settings → Software Updates → Check now</strong>. On earlier builds, use the download above. The in-app download backs up local settings only. Save your work, finish active tasks, make a full backup and quit DeployDesk before replacing it.</p>
-          <p>In step 2 choose <strong>Replace</strong> for DeployDesk.app only. Keep your Application Support folder, SSH keys, databases and Keychain items. If your Mac requires notarized software, keep your working version and wait for a notarized release.</p>
+          <p>In 0.44.2 or 0.44.1 build 65, choose <strong>Settings → Software Updates → Check now</strong>. On earlier builds, use the download above. The in-app download backs up local settings only. Save your work, finish active tasks, make a full backup and quit DeployDesk.</p>
+          <p>In step 2 choose <strong>Replace</strong> for DeployDesk.app only. Keep your Application Support folder, SSH keys, databases and Keychain items. Open the new app in the same macOS account. If your Mac requires notarized software, keep your working version and wait for a notarized release.</p>
         </details>
       </aside>
       <section id="verify" aria-labelledby="verify-title">
         <div>
           <p class="label">Step 01</p>
           <h2 id="verify-title">Check your download</h2>
-          <p>Download the disk image from the <a href="https://github.com/geo-rahul/deploydesk/releases/tag/v0.44.2">official GitHub release</a>. Choose the <strong>.dmg</strong> file from Downloads to compare it with the published SHA-256 checksum.</p>
+          <p>Download the disk image from the <a href="https://github.com/geo-rahul/deploydesk/releases/tag/v0.45.0">official GitHub release</a>. Choose the <strong>.dmg</strong> file from Downloads to compare it with the published SHA-256 checksum.</p>
           <p>Stop if it differs. A match confirms the file’s contents. It can’t establish that the publisher is trustworthy or the app is safe.</p>
           <details id="terminal">
             <summary>Check in Terminal instead</summary>
-            <p>With the original filename in Downloads, run this command and compare the first 64 characters with <a href="https://github.com/geo-rahul/deploydesk/releases/download/v0.44.2/SHA256SUMS">SHA256SUMS</a>.</p>
-            <code>shasum -a 256 ~/Downloads/DeployDesk-0.44.2-arm64.dmg</code>
+            <p>With the original filename in Downloads, run this command and compare the first 64 characters with <a href="https://github.com/geo-rahul/deploydesk/releases/download/v0.45.0/SHA256SUMS">SHA256SUMS</a>.</p>
+            <code>shasum -a 256 ~/Downloads/DeployDesk-0.45.0-arm64.dmg</code>
           </details>
         </div>
         <div class="scene check">
           <div class="checker">
             <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M9 31V8a3 3 0 0 1 3-3h17l10 10v10M28 5v11h11M10 25h15M10 19h9M10 31h10"/><path d="M24 29l10-4 10 4v5q0 7-10 11-10-4-10-11zM30 35l3 3 5-6"/></svg>
-            <strong id="filename">DeployDesk-0.44.2-arm64.dmg</strong>
+            <strong id="filename">DeployDesk-0.45.0-arm64.dmg</strong>
             <div id="picker" hidden>
               <label class="choose">Choose DMG to check
                 <input type="file" accept=".dmg" id="file" aria-describedby="local">
@@ -70,7 +70,7 @@
             <p id="result" role="status" aria-live="polite">Use the Terminal instructions to verify your file.</p>
             <details>
               <summary>Expected SHA-256</summary>
-              <code id="digest" data-bytes="18174794">3802d2fa40fd1fa5be6fd966fb53aa9ed21bd5f8af174c34f027b68fed64928c</code>
+              <code id="digest" data-bytes="18290603">299b5b62d6b4bcb272c471f2860446d12dfc1cd418b13f0be35e46d66843f74d</code>
             </details>
           </div>
         </div>
@@ -153,7 +153,7 @@
         </details>
         <details>
           <summary>The checksum doesn’t match</summary>
-          <p>Leave the file closed. Confirm you’re checking version 0.44.2 for Apple silicon. Download a fresh copy from the <a href="https://github.com/geo-rahul/deploydesk/releases/tag/v0.44.2">official release</a>. If the mismatch persists, <a href="https://github.com/geo-rahul/deploydesk/issues">report it</a> without including personal data.</p>
+          <p>Leave the file closed. Confirm you’re checking version 0.45.0 for Apple silicon. Download a fresh copy from the <a href="https://github.com/geo-rahul/deploydesk/releases/tag/v0.45.0">official release</a>. If the mismatch persists, <a href="https://github.com/geo-rahul/deploydesk/issues">report it</a> without including personal data.</p>
         </details>
         <details>
           <summary>Is my Mac compatible?</summary>
