@@ -6,6 +6,10 @@ Manage Linux servers over SSH, ship versioned builds, and investigate database p
 
 ![DeployDesk server overview with sample data](images/overview.png)
 
+## Android and iPhone
+
+[Explore DeployDesk Mobile](https://geo-rahul.github.io/deploydesk/mobile.html) for availability, local pairing, SSH access, privacy and update instructions. The [Android beta](https://github.com/geo-rahul/deploydesk/releases/tag/android-beta-v0.1.0-5) can connect directly to a test server or pair with the [Mac Link preview](https://github.com/geo-rahul/deploydesk/releases/tag/mac-link-beta-v0.45.0-67). Use a separate macOS test account and disposable data. The regular 0.44.2 preview does not include Link. iPhone distribution is pending. The Mac DMG and GitHub source archives cannot install a mobile app.
+
 ## Install the preview
 
 **Seeing “DeployDesk” Not Opened?** [View the illustrated macOS warning guide](https://geo-rahul.github.io/deploydesk/install.html#warning). You can [check your DMG locally in the browser](https://geo-rahul.github.io/deploydesk/install.html#verify) without uploading it.
@@ -41,6 +45,6 @@ Starting in 0.44.1 build 65, DeployDesk checks GitHub for new releases and previ
 
 Choosing **Download .dmg** in DeployDesk checks for active work and backs up local settings before opening the download in your browser. This backup excludes private keys, database files and snapshots. Keep your own full backup. Verify the DMG, quit and replace only the app. Installation is manual.
 
-DeployDesk and this site have no usage analytics. GitHub hosts the pages and publishes aggregate asset download counts. DeployDesk connects to the hosts and endpoints you configure. Update checks request public release metadata from GitHub without credentials, workspace details or installation IDs. This repository contains the website and public downloads. Application development happens separately.
+The Mac app and this site have no usage analytics. See the mobile page for scanner diagnostics. GitHub hosts the pages and publishes aggregate asset download counts. DeployDesk connects to the hosts and endpoints you configure. Update checks request public release metadata from GitHub without credentials, workspace details or installation IDs. This repository contains the website and public downloads. Application development happens separately.
 
 [Report an issue](https://github.com/geo-rahul/deploydesk/issues) with the macOS version, build number and steps to reproduce. Issues are public. Remove credentials, server addresses, database contents and other sensitive details.

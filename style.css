@@ -181,3 +181,12 @@ code { overflow-wrap: anywhere; color: white; font-size: .9em }
   :root { scroll-behavior: auto }
   * { transition: none !important }
 }
+.phone-intro { overflow: hidden; justify-content: space-between; padding-bottom: 0 }
+.phone-intro > div { max-width: 530px; padding-bottom: 6% }
+.phone-intro .button { margin-top: 24px; display: inline-flex }
+.phone-intro img { display: block; width: min(28%, 238px); height: auto; margin: 0 4% -15% 0; border: 6px solid #111527; border-radius: 30px; box-shadow: 0 0 0 2px #ffffff50, 0 12px 35px #02041985; transform: rotate(6deg) }
+@media (max-width:700px) {
+  .phone-intro img { width: min(72%, 220px); margin: 12px auto -40%; transform: none }
+  .phone-intro .button { height: auto; min-height: 46px; padding-block: 10px }
+  .phone-link { font-size: 13px }
+}

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeployDesk Mobile — SSH, monitoring and local sync for Android and iPhone</title>
+  <meta name="description" content="See how DeployDesk Mobile pairs with your Mac over Wi-Fi, stores selected profiles on your phone and connects directly to your servers over SSH.">
+  <meta name="theme-color" content="#101536">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="canonical" href="https://geo-rahul.github.io/deploydesk/mobile.html">
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="mobile.css">
+</head>
+<body id="top">
+  <a class="skip" href="#availability">Skip to downloads</a>
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a class="brand" href="./"><img src="images/icon.png" alt="" width="44" height="44">DeployDesk</a>
+      <div class="links"><a href="#pair">How it works</a><a href="#tools">Features</a><a href="#privacy">Privacy</a><a href="#availability">Downloads</a></div>
+      <a class="status" href="./">← Mac app</a>
+    </nav>
+  </header>
+  <main>
+    <section class="lead">
+      <div class="wrap">
+        <div class="copy">
+          <p class="label">DeployDesk Mobile</p>
+          <h1>Your servers,<br>within reach.</h1>
+          <p>Check a disk warning, read the logs and open a terminal from your phone. Bring selected profiles over from your Mac or start fresh.</p>
+          <div class="actions">
+            <a class="button primary" href="#android">Android <span aria-hidden="true">↓</span></a>
+            <a class="button glass" href="#iphone">iPhone <span aria-hidden="true">↓</span></a>
+          </div>
+          <small>Direct SSH &nbsp;·&nbsp; Local Wi-Fi sync &nbsp;·&nbsp; No cloud account</small>
+        </div>
+        <div class="phones">
+          <img src="images/mobile-terminal.png" alt="SSH terminal checking disk space" width="800" height="1680">
+          <img src="images/mobile-dashboard.png" alt="DeployDesk Mobile dashboard with a disk warning on Lab API" width="800" height="1680" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+    <section id="availability" class="wrap section">
+      <p class="label">Get the app</p>
+      <h2>Choose your phone.</h2>
+      <div class="platforms">
+        <article id="android">
+          <p class="label">Android 10+</p><h3>Android</h3>
+          <!-- android-release -->
+          <p>Public beta · Use test accounts only. Version 0.1.0 (5). Check the APK against the checksum in the release notes. Open the APK and approve installation in Android. If asked, allow installation for the browser or file manager you used. You can turn that permission off again afterwards.</p>
+          <a href="https://github.com/geo-rahul/deploydesk/releases/download/android-beta-v0.1.0-5/app.deploydesk.mobile.beta-0.1.0-5.apk">Download Android beta APK ↓</a>
+          <a href="https://github.com/geo-rahul/deploydesk/releases/tag/android-beta-v0.1.0-5">Release notes ↗</a>
+          <!-- /android-release -->
+        </article>
+        <article id="iphone">
+          <p class="label">iOS 16+</p><h3>iPhone</h3>
+          <!-- ios-release -->
+          <p>The iPhone build is in preparation. TestFlight invitations and an App Store download aren’t available yet.</p>
+          <a href="#updates">How iPhone updates work ↓</a>
+          <!-- /ios-release -->
+        </article>
+      </div>
+      <p class="note"><strong>Testing Nearby Sync?</strong> Get the <a href="https://github.com/geo-rahul/deploydesk/releases/tag/mac-link-beta-v0.45.0-67">Mac Link beta 0.45.0 (67) and checksums ↗</a> for Apple silicon on macOS 13 or later. The regular 0.44.2 preview doesn’t include Link. The beta uses the same desktop workspace, so use a separate macOS test account and keep your regular app in place. This ad hoc build lacks notarization and macOS may block it. Use test data only.</p>
+    </section>
+    <section id="pair" class="wrap section">
+      <p class="label">Nearby Sync</p>
+      <h2>Pair once. Choose what to share.</h2>
+      <ol class="steps">
+        <li><h3>Open Link on your Mac</h3><p>Join the same trusted Wi-Fi network. In DeployDesk, go to Settings → Linked Devices, enable Link and choose Manage → Link a device. Select the local interface and keep Manage open.</p></li>
+        <li><h3>Compare the codes</h3><p>Tap Link Desktop on your phone. Scan the QR code or enter the one-time ticket within two minutes. Compare all six digits on both screens. Reject the request if they differ.</p></li>
+        <li><h3>Approve this phone</h3><p>On the Mac, select Review access. Choose up to 256 items for this phone, then approve. Later, open Allow reconnect on the Mac and tap Sync now on the phone to pull changes.</p></li>
+      </ol>
+      <div class="route" aria-label="Two separate direct connections">
+        <div><strong>Mac</strong><span>DeployDesk Link</span></div>
+        <div class="wire"><span>Local Wi-Fi · TLS</span><b>Selected profiles</b></div>
+        <div><strong>Phone</strong><span>Encrypted workspace</span></div>
+        <div class="wire"><span>SSH · SFTP</span><b>Direct connection</b></div>
+        <div><strong>Server</strong><span>Your Linux host</span></div>
+      </div>
+    </section>
+    <section id="tools" class="wrap section tools">
+      <div>
+        <p class="label">Independent access</p>
+        <h2>Your Mac can stay off.</h2>
+        <p>Start Fresh with a phone-only profile or use a synced server. Verify the host fingerprint with your administrator. Then use an authorized password or generate a phone SSH key and have its public key added to the server.</p>
+        <p>Your phone needs a route to the server, such as an approved VPN. Pairing alone grants no server login.</p>
+        <ul>
+          <li><strong>Health</strong> · Check CPU, memory and disk use. See when a sample was taken.</li>
+          <li><strong>Terminal</strong> · Switch SSH tabs, use saved commands or attach to tmux.</li>
+          <li><strong>Services and files</strong> · Read journal entries, confirm a service action or download files over SFTP.</li>
+          <li><strong>Databases</strong> · Inspect read-only PostgreSQL, MySQL and MariaDB snapshots over verified TLS or an SSH tunnel.</li>
+        </ul>
+      </div>
+      <figure>
+        <a href="images/mobile-database.png"><img src="images/mobile-database.png" alt="Database health showing one PostgreSQL lock wait and two long queries" width="800" height="1680" loading="lazy"></a>
+        <figcaption>App previews use sample data.</figcaption>
+      </figure>
+    </section>
+    <section class="wrap section" id="faq">
+      <div><p class="label">Under the hood</p><h2>How it connects.</h2></div>
+      <div>
+        <details open><summary>What technology connects the devices?</summary>
+          <p>DeployDesk uses Flutter and Dart with native Kotlin and Swift integrations. Bonjour (mDNS/DNS-SD) helps find the Mac on your local network. A private IPv4 address and port connect the phone directly to Link. Manual entry works when discovery is blocked but the network still permits direct connections.</p>
+          <p>The ticket pins the Mac’s TLS certificate. Your phone signs a fresh challenge with a dedicated P-256 Link key. After approval, the phone pulls a snapshot, then versioned changes. The Mac checks access again for each phone. Closing Manage stops the listener.</p>
+        </details>
+        <details><summary>What stays on my Mac?</summary>
+          <p>Only approved profile details, verified fingerprints, commands, thresholds and supported database settings transfer. Mac passwords, private keys and terminal history stay out of sync. Review command text for secrets. Changes on the phone never overwrite the Mac workspace.</p>
+        </details>
+        <details id="privacy" open><summary>Where is my information stored?</summary>
+          <p>Profiles, optional saved credentials and recent readings live in an AES-GCM encrypted workspace protected by Android Keystore or the iPhone Keychain. Your phone uses a separate SSH identity for server access. A device lock is required. Exported files and clipboard copies leave that protection.</p>
+          <p>No DeployDesk cloud relay is involved. GitHub hosts this site and receives release checks. Camera use is optional. Android QR scanning uses Google ML Kit, which processes images on the device and can send <a href="https://developers.google.com/ml-kit/android-data-disclosure">diagnostics and usage information</a>. You can enter the ticket manually.</p>
+        </details>
+        <details id="updates" open><summary>How do updates work?</summary>
+          <p>Mobile builds check public GitHub release information on launch and every six hours while open. Under More → Software updates, check manually or disable automatic checks. These requests exclude credentials, server data and workspace contents.</p>
+          <p>Android GitHub builds can download APKs automatically on unmetered Wi-Fi if you opt in. DeployDesk verifies the file, app identity and signing certificate before Android asks for confirmation. Finish terminal work first. If Android asks, allow installs for DeployDesk only and return to Install update.</p>
+          <p>On iPhone, GitHub announces the version. Install through TestFlight or the App Store and manage automatic installation there. Do not try to install a GitHub source archive on a phone.</p>
+        </details>
+        <details><summary>What if the Mac is unreachable?</summary>
+          <p>Check Local Network access on your Mac and iPhone, the chosen Wi-Fi interface and any network isolation. Reopen Manage. If the address or port changed, use Reconnect to Mac. Never expose the pairing port to the internet. Existing direct SSH access works independently.</p>
+        </details>
+        <details><summary>What if a phone is lost?</summary>
+          <p>Remove it from Linked Devices on the Mac to stop future sync. Ask your administrator to revoke its SSH key on every account, close active sessions and rotate exposed passwords. Removal cannot erase an offline phone. Use device lock or remote erase and pair a replacement separately.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="./"><img src="images/icon.png" width="36" height="36" alt="">DeployDesk</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
